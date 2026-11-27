@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BCM Salem Kohhran</string>
+    <string name="title_activity_main">BCM Salem Kohhran</string>
+    <string name="package_name">com.bcmsalem.kohhran</string>
+    <string name="custom_url_scheme">com.bcmsalem.kohhran</string>
+</resources>
